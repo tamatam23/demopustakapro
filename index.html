@@ -9691,6 +9691,7 @@
 
                     function enhanceSelect(sel) {
                         if (!sel || sel.nodeName !== 'SELECT' || sel._csEnhanced || sel.multiple) return;
+                        if (sel.classList.contains('swal2-select') || (sel.closest && sel.closest('.swal2-container, .swal2-popup'))) return;
                         if (!sel.parentNode) return;
                         sel._csEnhanced = true;
 
