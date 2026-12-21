@@ -4842,7 +4842,7 @@
                     var userObj = Auth.getUser();
                     var adminName = (dbAdmin && dbAdmin.nama) ? dbAdmin.nama : (userObj && userObj.fullname ? userObj.fullname : 'Admin');
                     var greetEl = document.getElementById('welcomeGreeting'), greetText = document.getElementById('greetingText');
-                    if (greetEl && greetText) { greetText.innerHTML = greeting + ', ' + escapeHTML(adminName) + '! 👋'; greetEl.classList.remove('hidden'); }
+                    if (greetEl && greetText) { greetText.innerHTML = greeting + ', ' + escapeHTML(adminName) + '!'; greetEl.classList.remove('hidden'); }
                 }
                 window.renderPeringkatPage = function () {
                     renderActiveStudentsCard();
